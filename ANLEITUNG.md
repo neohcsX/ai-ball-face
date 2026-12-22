@@ -1,4 +1,4 @@
-# KI-Kugel mit Gesicht — Firmware 9.1.0
+# KI-Kugel mit Gesicht — Firmware 9.2.0
 
 XiaoZhi-Sprachassistent mit animiertem Gesicht statt Emoji-Anzeige.
 
@@ -7,11 +7,63 @@ XiaoZhi-Sprachassistent mit animiertem Gesicht statt Emoji-Anzeige.
 **Nur für:** SpotPear ESP32-S3 AI-Kugel (ESP32-S3 **N16R8**, rundes 1,28"-Display 240×240,
 Touch, Lautsprecher). Auf anderen Geräten läuft diese Datei nicht.
 
-Datei: `ki-kugel-9.1.0-2026-11-12.bin` (eine Datei, wird ab Adresse 0x0 geschrieben)
-SHA-256: `5a82fbdd70b7f29b4c65a51b770db24cc2b5571c9e194aaad7335aa9bb5c6df0`
+**Download:** Die Firmware-Dateien liegen nicht in der Dateiliste des Projekts, sondern auf GitHub unter
+**[Releases → neueste Version](../../releases/latest)** (rechte Seite), Abschnitt „Assets“. Immer die neueste nehmen.
 
-Update-Datei: `ki-kugel-9.1.0-2026-11-12-update.bin` (behält die Einstellungen, wird ab Adresse **0xd000** geschrieben)
-SHA-256: `2bfd184ff695c90df0c3a8be31a4e616f9cb42d43ddfa584fdb2f14013099744`
+Datei: `ki-kugel-9.2.0-2026-12-22.bin` (eine Datei, wird ab Adresse 0x0 geschrieben)
+SHA-256: `e49e3f87a6f06630b36dba6450303e6ad36b13e8a1819926c0420ec2eb894e50`
+
+Update-Datei: `ki-kugel-9.2.0-2026-12-22-update.bin` (behält die Einstellungen, wird ab Adresse **0xd000** geschrieben)
+SHA-256: `82802076baa4eddeabbb276512cf139680157d101beda6c5816106845ef32ceb`
+
+## Neu in 9.2.0
+- **Woraus ist sie heute?** Die Kugel kann aus 18 Materialien bestehen, live in 3D gezeichnet:
+  Gelee, Lavalampe (auch blau), Patchwork, Erde, Mond (zeigt die echte Mondphase), Seifenblase,
+  Discokugel (Farben zur Musik), Aquarium (die Augen folgen dem Fisch), Bällebad (Wischen wirbelt die
+  Bälle auf), Plasmakugel (Blitze folgen dem Finger), Universum, Fußball, Wollknäuel, Feuer, Gasfeuer,
+  Wasser und „Stimmung“ (die Oberfläche zeigt das Gefühl). „Mach dich aus Lava“ oder auf der
+  Einstellungsseite. Jede Kopfform merkt sich ihr eigenes Material. Waagerecht wischen bringt die Kugel
+  ins Drehen. Ein leichter Weichzeichner glättet die Muster (Einstellungsseite: „Soft material“)
+- **Frei mischen:** Augen, Kopfform (Kugel, Tropfen, Wassertropfen, Wolkenwesen, ohne Kopf) und Material
+  lassen sich einzeln wählen — ein brennender Tropfen mit Cute-Augen, ein Fußball mit Alien-Augen … Auf der
+  Einstellungsseite gibt es dafür je ein Feld, dazu fertige Vorlagen (Katze, Alien, Tropfen, Flamme,
+  Wolkenwesen …)
+- **Wolkenwesen mit eigenem Wetter:** eine flauschige Wolke statt der Kugel, mit kleinen Wolken-Augenbrauen; Regenbogen bei Freude, Blitze bei Ärger,
+  Regen bei Traurigkeit (Einstellungsseite: „Cloud brows + weather“)
+- **Scheibenwischer:** nach viel Antippen sind Fingerabdrücke auf dem Glas — dann putzt ein Wischer sie weg
+- **Mehr Eigenleben:** Sie entwickelt mit der Zeit eigene Züge (lebhaft, anhänglich, zutraulich, verspielt),
+  hat eine Tageslaune, niest manchmal, schaut abends Glühwürmchen nach, träumt vom Tag, zittert bei Kälte
+  und schwitzt bei Hitze, freut sich je nach Pause anders aufs Wiedersehen und fragt später nach, wie
+  etwas ausgegangen ist
+- **Eigene Lebensgeschichte:** Sie merkt sich ihr erstes Gespräch, ihren ersten Sieg gegen dich und
+  erinnert an runde Tage
+- **Taschenlampe:** „mach Licht“ — der ganze Bildschirm leuchtet, Antippen beendet es.
+- **Radio-Favoriten mit freier Musik:** im Touch-Menü stehen jetzt Sender, deren Musik gemeinfrei oder frei
+  lizenziert ist (Public Domain Classical und Schlager, TheRadio.CC, NCS Radio/Chill/House, Royalty Free 24/7)
+  — gut, wenn du Videos von der Kugel machen willst. Bei NCS und Creative Commons gehören Titel und Künstler in
+  die Videobeschreibung. Selbst gewählte Favoriten bleiben beim Update erhalten; SWR3 & Co. gibt es weiter
+  per Sprache
+- **Flüssiger:** schnelleres Zeichnen und Senden ans Display (volle 25 Bilder/s, auch mit Material)
+- **Internet-Radio:** „spiel SWR3“, „mach Deutschlandfunk an“, „Radio aus“ — jeder Sendername (unbekannte
+  sucht sie im Netz) oder Menü → Extras → Radio. Waagerecht wischen = nächster Favorit, senkrecht =
+  Lautstärke; unten Sender und Liedtitel. Beim Sprechen pausiert es, zur Musik tanzt sie mit. Favoriten
+  und ein Radio-Wecker werden auf der Einstellungsseite eingestellt
+- **Einstellungen im Browser:** Menü → Extras → web zeigt eine Adresse; am Handy oder PC (im selben WLAN)
+  öffnen. Abschalten/Abdunkeln, Schlaf und Nachtlicht, Anzeige (Ohren, Haare, Glow, obere Leiste,
+  Lautstärke-/Akku-Bogen, spanische Wand, Uhr 12/24 h). Antippen der Kugel beendet es
+- **Timer und Wecker per Touch:** Menü → Extras → Timer / Wecker, auf einem Zifferblatt (erst Stunden,
+  dann Minuten)
+- **Neues Spiel: Breakout** („lass uns Breakout spielen“) — rundes Feld, dein Schläger ist ein Bogen unten,
+  Bonus-Kapseln (breiterer Schläger) und Herzen (Extraleben)
+- **Von selbst:** ab und zu liest sie Zeitung (mit Lesebrille) oder zählt Schäfchen, die über einen Zaun
+  springen — nachts manchmal im Schlaf
+- **Haare:** „Haare an“, „rote Haare“ — drei gelockte Haare oben, die mit dem Kopf schwingen
+- **Umziehen hinter der spanischen Wand:** wenn sie ein ganzes Outfit oder einen anderen eingebauten
+  Look anzieht (auf der Einstellungsseite abschaltbar)
+- **Lauschhand:** beim Zuhören gleitet eine Hand an den Kopf
+- Ihre eigenen Bilder sind jetzt ausgemalt und passen besser aufs Display; „Sparkle“ ist jetzt ein
+  Sternenstaub-Look; Sparkle und Hearts färben sich nach Stimmung; schnelleres Zeichnen (Augen, Glow, Ohren)
+- Basis XiaoZhi 2.6.0; Aktivierungscode und Fehlergründe stehen auf dem Display
 
 ## Flashen
 
@@ -22,7 +74,7 @@ gespeicherte Looks). Danach startet die Kugel wie neu. Ohne Datenverlust: siehe 
 1. Chrome oder Edge öffnen: <https://espressif.github.io/esptool-js/>
 2. Kugel per USB-C anstecken (Datenkabel, kein reines Ladekabel), **Connect**, Gerät
    „USB JTAG/serial debug unit“ wählen.
-3. Flash Address `0x0`, Datei `ki-kugel-9.1.0-2026-11-12.bin` wählen, **Program**.
+3. Flash Address `0x0`, Datei `ki-kugel-9.2.0-2026-12-22.bin` wählen, **Program**.
 4. Nach „Done“ die Kugel kurz abstecken oder Reset drücken.
 
 Klappt es nicht?
@@ -34,15 +86,15 @@ Klappt es nicht?
 ### Update ohne Datenverlust
 Läuft auf der Kugel schon eine frühere Version **dieser** Firmware, behält die Update-Datei WLAN,
 Aktivierung und gespeicherte Looks. Gleich wie oben, aber Flash Address **`0xd000`** und Datei
-`ki-kugel-9.1.0-2026-11-12-update.bin` — **nie an 0x0** schreiben, dann startet die Kugel nicht mehr
+`ki-kugel-9.2.0-2026-12-22-update.bin` — **nie an 0x0** schreiben, dann startet die Kugel nicht mehr
 (dann einfach die volle Datei an 0x0 flashen). Kommandozeile:
-`esptool --chip esp32s3 write-flash 0xd000 ki-kugel-9.1.0-2026-11-12-update.bin`
+`esptool --chip esp32s3 write-flash 0xd000 ki-kugel-9.2.0-2026-12-22-update.bin`
 Bei Original-/Werks-Firmware oder Problemen immer die volle Datei nehmen.
 
 ### Variante B — Kommandozeile
 ```bash
 pip install esptool
-esptool --chip esp32s3 write-flash 0x0 ki-kugel-9.1.0-2026-11-12.bin
+esptool --chip esp32s3 write-flash 0x0 ki-kugel-9.2.0-2026-12-22.bin
 ```
 (Port wird meist selbst gefunden; sonst `-p /dev/ttyACM0` bzw. `-p COM5` ergänzen.)
 
@@ -63,13 +115,13 @@ esptool --chip esp32s3 write-flash 0x0 ki-kugel-9.1.0-2026-11-12.bin
   Brille, Brauen, Mund und Pupille gleichermaßen
 - **Aussehen:** „Mach die Augen blau“, „Cute-Look“, „Brille auf“, „Kugel rot“,
   „Schuhe aus“, „2D-Modus“, „halt still“ / „beweg dich wieder“ (Kopf, Blick und Heranzoomen stehen; im 2D füllt das Gesicht dann den ganzen Schirm), „würfel dein Aussehen“, „merk dir das“ / „speichere als Outfit …“, „zieh Outfit … an“
-- **Looks (eingebaut):** Roboter, Visier, Cute, Box, **Katze**, Pille, Pixel, Ei, Hex, **Otto**, **Kapsel**, **Alien**, **Alien green**, **Droplet**, **Flame**, **Gas flame** — „Droplet-Look“: himmelblauer Tropfenkopf mit runden weißen Augen und Wasser, das sich bewegt; wo du hintippst oder wischst, beginnt eine Welle, ebenso wo eine Fliege oder ein Schmetterling landet, und der Tropfen neigt sich mit dem Kopf. „Flame-Look“: der Kopf brennt wie ein altes Demo-Feuer („Gas flame“: dasselbe in Blau). Ins Mikrofon pusten lässt die Flammen flackern und sich ducken; lange und kräftig pusten bläst sie aus (Rauchwölkchen), dann lodert sie wieder auf. Fliegen und Schmetterlinge, die zu nahe kommen, verbrennen (sie ist traurig — oder freut sich hämisch, je nach Charakter). Im Schlaf wird das Feuer zur Glut (die Gasflamme zu einem kleinen blauen Flammenkranz), Pusten facht die Glut an. „Alien-Look“ bringt schräge schwarze Mandel-Augen auf einem weißen Tropfen-Kopf („Alien green“: grüner Kopf, ohne Glow). „Kapsel-Look“ bringt hohe,
+- **Looks (eingebaut):** Roboter, Visier, Cute, Box, **Katze**, Pille, Pixel, Ei, Hex, **Otto**, **Kapsel**, **Alien**, **Alien green**, **Droplet**, **Flame**, **Gas flame**, **Beak**, **Sparkle**, **Hearts**, **Cloud** — „Beak-Look“: große Kulleraugen mit kleinem orangefarbenem Schnabel statt Mund; „Sparkle-Look“: Sternenstaub-Augen mit goldenem Schimmer, der sich nach der Stimmung färbt; „Hearts-Look“: Herzaugen mit schwebenden Herzchen; diese drei machen im Schlaf eine Schlafblase; „Droplet-Look“: himmelblauer Tropfenkopf mit runden weißen Augen und Wasser, das sich bewegt; wo du hintippst oder wischst, beginnt eine Welle, ebenso wo eine Fliege oder ein Schmetterling landet, und der Tropfen neigt sich mit dem Kopf. „Flame-Look“: der Kopf brennt wie ein altes Demo-Feuer („Gas flame“: dasselbe in Blau). Ins Mikrofon pusten lässt die Flammen flackern und sich ducken; lange und kräftig pusten bläst sie aus (Rauchwölkchen), dann lodert sie wieder auf. Fliegen und Schmetterlinge, die zu nahe kommen, verbrennen (sie ist traurig — oder freut sich hämisch, je nach Charakter). Im Schlaf wird das Feuer zur Glut (die Gasflamme zu einem kleinen blauen Flammenkranz), Pusten facht die Glut an. „Alien-Look“ bringt schräge schwarze Mandel-Augen auf einem weißen Tropfen-Kopf („Alien green“: grüner Kopf, ohne Glow). „Kapsel-Look“ bringt hohe,
   leuchtend cremeweiße Augen (fröhlich als Bogen, mit Bäckchen). „mach den Otto-Look“ bringt
   hellblaue Kastenaugen mit Bildschirmzeilen und einen kleinen gefüllten Mund (Strich, Lächeln, Hügel oder
   kleines „o“ je nach Stimmung, öffnet sich beim Sprechen). „sei eine Katze“ bringt
   Mandelaugen mit Schlitzpupille, Katzenohren auf der Kugel (im 2D-Modus als zwei Striche über den Augen), Schnauze mit Schnurrhaaren und Pfoten; ab und zu miaut sie, und statt des Fußballs spielt sie mit einem Wollknäuel
   (als Schuhe und statt der Hände)
-- **Einzeln:** „Katzenohren / runde Ohren / Ohren weg“, „orange Ohren“, „Ohren hinter den Kopf“,
+- **Einzeln:** „Haare an / aus“, „blaue Haare“, „Katzenohren / runde Ohren / Ohren weg“, „orange Ohren“, „Ohren hinter den Kopf“,
   „Katzenschnauze“, „Schnurrhaare an/aus“, „Schnurrhaare pink“, „Linien-Augen“ / „Linien-Augen mit Umrandung“ („3D“ zurück), „Pfoten statt Hände“, „Stiefel an“, „Augenform Sechseck“,
   „Schlitzpupille“, „mach die Pupillen glatter“, „glatte Augenränder“
 - **Mund/Brauen:** „Mund an“, „gefüllter Mund“, „Mund höher/breiter“, „runde Augenbrauen“, „Brauen braun“
@@ -107,6 +159,8 @@ esptool --chip esp32s3 write-flash 0x0 ki-kugel-9.1.0-2026-11-12.bin
   - „Zahlenraten“ — du denkst dir eine Zahl, er rät und du sagst höher/tiefer
   - „Snake“ — die Schlange läuft auf einem runden Feld; wischen (oder in die Richtung tippen) lenkt,
     Futter macht sie länger und schneller, Rand oder sich selbst beißen = Ende
+  - „Lass uns Breakout spielen“ — mit dem Bogen-Schläger unten (Finger) den Ball in die Steine lenken;
+    fallende Kapseln machen den Schläger breiter, Herzen geben ein Extraleben
   - „Lass uns Ping Pong spielen“ (oder Menü → Spiele → gegen ihn → „round“ / „square“) — seine Augen
     werden zu Schlägern, die Pupillen fliegen zusammen zum Ball. Rund im Gesichtsfeld: dein
     Schläger ist der rechte Bogen, mit dem Finger am Rand führen; „eckig“ gibt das klassische Feld im
@@ -119,8 +173,8 @@ esptool --chip esp32s3 write-flash 0x0 ki-kugel-9.1.0-2026-11-12.bin
   - **Rekorde** bleiben gespeichert (neuer Rekord: „NEW RECORD!“ + Applaus); „Was sind meine Rekorde?“,
     „Lösch den Maulwurf-Rekord“ / „Lösch alle Rekorde“
 - **Menü (ohne Sprache / ohne Internet):** lang aufs Display drücken. Drei Felder:
-  **Spiele** (allein | gegen ihn), **Extras** (Uhr, WLAN einrichten, Bewegung an/aus, 2D-Ohren an den Augen / am Kopf, Glow schwach/mittel/stark, obere Leiste als Text oder Bilder), **Einstellungen**
-  (Lautstärke, Effekte, Helligkeit). Die Mitte geht zurück bzw. schließt. Die Spiele laufen ganz auf der Kugel
+  **Spiele** (allein | gegen ihn), **Extras** (Uhr, Timer, Wecker, Radio, WLAN einrichten, Bewegung an/aus,
+  web = Einstellungen im Browser), **Einstellungen** (Lautstärke, Effekte, Helligkeit). Die Mitte geht zurück bzw. schließt. Die Spiele laufen ganz auf der Kugel
 - **Lautstärke:** „Effekte leiser / aus“ (Ball, Brabbeln, Spielgeräusche … getrennt von Sprache und
   Wecker), „zeig die Lautstärke dauerhaft an“, „zeig den Akkustand an“, „zeig das WLAN-Signal an“
   (kleines WLAN-Symbol am rechten Rand: weiß = gut, orange = schwach, rot = sehr schwach)
@@ -148,7 +202,9 @@ esptool --chip esp32s3 write-flash 0x0 ki-kugel-9.1.0-2026-11-12.bin
   waagerecht wischen = streicheln (mehrmals schnell hintereinander = kitzeln), lang drücken = Menü
 
 ## Hinweise
-- Die Firmware meldet sich als Version 9.1.0, damit XiaoZhi sie **nicht** automatisch durch
+- Im Akkubetrieb dunkelt die Kugel nicht mehr nach einer Minute ab; sie schaltet sich nach 30 Minuten
+  ohne Gespräch selbst aus (am USB nie).
+- Die Firmware meldet sich als Version 9.2.0, damit XiaoZhi sie **nicht** automatisch durch
   die Original-Firmware ersetzt. Wer zur Original-Firmware zurück will, flasht diese neu.
 - Gespräche laufen über die Server von xiaozhi.me (Cloud). Gesicht, Töne und Animationen
   laufen komplett auf der Kugel. Ein gemaltes Bild geht nur dann an den Server (Bilderkennung),
@@ -159,5 +215,9 @@ esptool --chip esp32s3 write-flash 0x0 ki-kugel-9.1.0-2026-11-12.bin
 - Die Kugel meldet sich alle 2 Sekunden im eigenen WLAN (UDP-Port 4210, nur lokales Netz, nicht ins
   Internet) mit Name, Look und Stimmung — für das Zusammenspiel mit weiteren Gesichtern. Von anderen
   Geräten nimmt sie nur Look-Befehle an (Look, Farbe, Pupille, Brauen, Mund).
+- Radio: Sendernamen werden bei api.radio-browser.info nachgeschlagen, der Ton kommt direkt vom Sender.
+  Sonst wird nichts gesendet.
+- Die Einstellungsseite läuft nur, solange man sie im Menü öffnet (Extras → web), im eigenen Netz und
+  ohne Passwort; Antippen der Kugel beendet sie.
 - Lizenzhinweise der enthaltenen Software (XiaoZhi, ESP-IDF, LovyanGFX u. a.): `LIZENZEN.txt` —
   bei einer Weitergabe bitte immer mitgeben.

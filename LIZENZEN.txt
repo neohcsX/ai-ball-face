@@ -19,7 +19,9 @@ Hinweise jeder Weitergabe beiliegen. Die vollständigen Lizenztexte stehen weite
   weitere Komponenten aus der ESP-Component-Registry jeweils unter ihren eigenen Lizenzen
   (Apache 2.0 / MIT / Espressif), siehe https://components.espressif.com
 
-Gesicht, Animationen und Anpassungen: eigener Code des Herausgebers dieser Firmware.
+Gesicht, Animationen und Anpassungen: eigener Code des Herausgebers dieser Firmware. Die Grundidee
+(Augen als Formen mit Ausdrücken, Blinzeln und Blickführung) stammt aus den ESP32-Augen von Luis Llamas
+(luisllamas.es, 2020) -- danke! Übernommener Code ist nicht mehr enthalten (2026-11 neu geschrieben).
 Der kleine JPEG-Kodierer der Malfläche folgt dem Aufbau von jo_jpeg (Jon Olick, gemeinfrei / Public Domain).
 
 Töne (bearbeitet und eingebettet, keine Namensnennung erforderlich):

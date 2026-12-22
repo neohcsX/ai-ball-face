@@ -19,7 +19,9 @@ notices accompany every copy. The full licence texts follow below.
   further components from the ESP Component Registry, each under its own licence
   (Apache 2.0 / MIT / Espressif), see https://components.espressif.com
 
-Face, animations and adaptations: original code by the publisher of this firmware.
+Face, animations and adaptations: original code by the publisher of this firmware. The basic idea
+(eyes as shapes with expressions, blinking and gaze) comes from the ESP32 eyes by Luis Llamas
+(luisllamas.es, 2020) -- thank you! No copied code remains (rewritten 2026-11).
 The small JPEG encoder of the drawing canvas follows the structure of jo_jpeg (Jon Olick, public domain).
 
 Sounds (edited and embedded, no attribution required):
