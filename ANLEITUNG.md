@@ -11,10 +11,10 @@ Touch, Lautsprecher). Auf anderen Geräten läuft diese Datei nicht.
 **[Releases → neueste Version](../../releases/latest)** (rechte Seite), Abschnitt „Assets“. Immer die neueste nehmen.
 
 Datei: `ki-kugel-9.2.0-2026-12-22.bin` (eine Datei, wird ab Adresse 0x0 geschrieben)
-SHA-256: `e49e3f87a6f06630b36dba6450303e6ad36b13e8a1819926c0420ec2eb894e50`
+SHA-256: `43020780b6271cdee3782853d4b038646c642388b25e95ef735f40f6854330c9`
 
 Update-Datei: `ki-kugel-9.2.0-2026-12-22-update.bin` (behält die Einstellungen, wird ab Adresse **0xd000** geschrieben)
-SHA-256: `82802076baa4eddeabbb276512cf139680157d101beda6c5816106845ef32ceb`
+SHA-256: `9a85343483703481c6ee451bc4d20781baa30af81ae328e5e78a1398442e9622`
 
 ## Neu in 9.2.0
 - **Woraus ist sie heute?** Die Kugel kann aus 18 Materialien bestehen, live in 3D gezeichnet:
@@ -23,7 +23,8 @@ SHA-256: `82802076baa4eddeabbb276512cf139680157d101beda6c5816106845ef32ceb`
   Bälle auf), Plasmakugel (Blitze folgen dem Finger), Universum, Fußball, Wollknäuel, Feuer, Gasfeuer,
   Wasser und „Stimmung“ (die Oberfläche zeigt das Gefühl). „Mach dich aus Lava“ oder auf der
   Einstellungsseite. Jede Kopfform merkt sich ihr eigenes Material. Waagerecht wischen bringt die Kugel
-  ins Drehen. Ein leichter Weichzeichner glättet die Muster (Einstellungsseite: „Soft material“)
+  ins Drehen. Ein leichter Weichzeichner glättet die Muster (Einstellungsseite: „Soft material“).
+  Klingelt Timer oder Wecker, wirbeln die Blasen im Gelee und die Bälle im Bällebad durcheinander
 - **Frei mischen:** Augen, Kopfform (Kugel, Tropfen, Wassertropfen, Wolkenwesen, ohne Kopf) und Material
   lassen sich einzeln wählen — ein brennender Tropfen mit Cute-Augen, ein Fußball mit Alien-Augen … Auf der
   Einstellungsseite gibt es dafür je ein Feld, dazu fertige Vorlagen (Katze, Alien, Tropfen, Flamme,

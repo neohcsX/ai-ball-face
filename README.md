@@ -11,10 +11,10 @@ touch, speaker). This file will not run on other devices.
 (right-hand side of the GitHub page), section “Assets”. Always take the newest one.
 
 File: `ki-kugel-9.2.0-2026-12-22.bin` (single file, written at address 0x0)
-SHA-256: `e49e3f87a6f06630b36dba6450303e6ad36b13e8a1819926c0420ec2eb894e50`
+SHA-256: `43020780b6271cdee3782853d4b038646c642388b25e95ef735f40f6854330c9`
 
 Update file: `ki-kugel-9.2.0-2026-12-22-update.bin` (keeps settings, written at address **0xd000**)
-SHA-256: `82802076baa4eddeabbb276512cf139680157d101beda6c5816106845ef32ceb`
+SHA-256: `9a85343483703481c6ee451bc4d20781baa30af81ae328e5e78a1398442e9622`
 
 ## New in 9.2.0
 - **What is it made of today?** The ball can be made of 18 materials, drawn live in 3D: jelly,
@@ -23,7 +23,8 @@ SHA-256: `82802076baa4eddeabbb276512cf139680157d101beda6c5816106845ef32ceb`
   plasma ball (lightning follows the finger), space, football, ball of wool, fire, gas fire, water and
   “mood” (the surface shows the feeling). “Make yourself out of lava” or on the settings page. Each head
   shape remembers its own material. A horizontal swipe sets the ball spinning. A light soft filter smooths
-  the patterns (settings page: “Soft material”)
+  the patterns (settings page: “Soft material”). When the timer or alarm rings, the bubbles in the jelly and the balls
+  in the ball pit whirl around
 - **Mix and match:** eyes, head shape (ball, drop, water drop, cloud creature, no head) and material can be
   chosen separately — a burning drop with cute eyes, a football with alien eyes … The settings page has a
   field for each, plus ready-made presets (cat, alien, droplet, flame, cloud creature …)
